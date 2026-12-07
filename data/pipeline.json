@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated": "2026-11-16",
+    "updated": "2026-12-07",
     "schema": "v2",
     "note": "各平台未来排播 pipeline。按平台→发布会→板块(section)→项目层级组织，完整录入官方发布会片单。date_confirmed=true 表示确切上线日期，false 表示模糊时间(如2026/2026Q3)。每周一全网检索更新档期。"
   },
@@ -873,11 +873,11 @@
                   "ip_origin": "小说",
                   "ip_name": "傲风（风行烈）",
                   "synopsis": "女频强者/玄幻题材。",
-                  "release_window": "TBD",
-                  "date_confirmed": false,
-                  "release_status": "预告",
+                  "release_window": "2026-11-27",
+                  "date_confirmed": true,
+                  "release_status": "已定档",
                   "notes": "全新IP首次公开。",
-                  "source_url": "https://finance.sina.cn/2026-06-22/detail-iniekknt9781181.d.html"
+                  "source_url": "https://www.toutiao.com/a7714689135952314931"
                 },
                 {
                   "title": "混在末日独自成仙",
@@ -1035,11 +1035,11 @@
                   "ip_origin": "小说",
                   "ip_name": "灵境行者（卖报小郎君）",
                   "synopsis": "神游夜巡、诸邪退散，高节奏剧情+三个大型游戏副本。",
-                  "release_window": "TBD",
-                  "date_confirmed": false,
-                  "release_status": "预告",
+                  "release_window": "2026-09-03",
+                  "date_confirmed": true,
+                  "release_status": "已定档",
                   "notes": "阅文创世系IP。",
-                  "source_url": "https://finance.sina.cn/2026-06-22/detail-iniekknt9781181.d.html"
+                  "source_url": "https://baike.baidu.com/item/%E3%80%8A%E7%81%B5%E5%A2%83%E8%A1%8C%E8%80%85%E3%80%8B/64769757"
                 },
                 {
                   "title": "火旺",
@@ -1047,11 +1047,11 @@
                   "ip_origin": "小说",
                   "ip_name": "火旺",
                   "synopsis": "「东方克苏鲁修仙」开创之作，克苏鲁与道教修仙融合创造新视觉语言。",
-                  "release_window": "2026-12",
-                  "date_confirmed": false,
-                  "release_status": "预告",
+                  "release_window": "2026-12-05",
+                  "date_confirmed": true,
+                  "release_status": "已定档",
                   "notes": "确定今年与观众见面。2026-11新浪爆料「12月底播」，细化至12月，官方尚未公布确切日。",
-                  "source_url": "https://finance.sina.cn/2026-06-22/detail-iniekknt9781181.d.html"
+                  "source_url": "https://baike.baidu.com/item/%E9%81%93%E8%AF%A1%E5%BC%82%E4%BB%99/65205808"
                 },
                 {
                   "title": "神秘复苏",
@@ -1882,11 +1882,11 @@
                   "ip_origin": "小说",
                   "ip_name": "择日飞升",
                   "synopsis": "捕蛇少年破局修仙内卷，融合永州民俗与巫傩体系，揭飞升骗局。",
-                  "release_window": "TBD",
-                  "date_confirmed": false,
-                  "release_status": "预告",
+                  "release_window": "2026-07-18",
+                  "date_confirmed": true,
+                  "release_status": "已定档",
                   "notes": "中影年年，方翔导演；水墨重彩壁画打造瑰丽诡谲世界。",
-                  "source_url": "https://pages.iqiyi.com/p/scpr/63x0awbw.html"
+                  "source_url": "https://pages.iqiyi.com/m/zbs/iqiyiijoyyldcydm2026.html"
                 },
                 {
                   "title": "异兽迷城",
@@ -2447,11 +2447,11 @@
                   "ip_origin": "原创剧本",
                   "ip_name": "灵笼（艺画开天）",
                   "synopsis": "「幸存者能否重夺未来」，末世灯塔文明的生存抉择。",
-                  "release_window": "2026H2",
+                  "release_window": "2027H2",
                   "date_confirmed": false,
                   "release_status": "预告",
                   "notes": "",
-                  "source_url": "https://bgm.tv/index/84849"
+                  "source_url": "https://baike.baidu.com/item/2026-2027%E5%B9%B4%E5%9B%BD%E5%88%9B%E5%8A%A8%E7%94%BB%E4%BD%9C%E5%93%81%E5%8F%91%E5%B8%83%E4%BC%9A/69830272"
                 }
               ]
             },
