@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated": "2026-12-07",
+    "updated": "2026-12-21",
     "schema": "v2",
     "note": "各平台未来排播 pipeline。按平台→发布会→板块(section)→项目层级组织，完整录入官方发布会片单。date_confirmed=true 表示确切上线日期，false 表示模糊时间(如2026/2026Q3)。每周一全网检索更新档期。"
   },
@@ -272,10 +272,10 @@
                   "ip_origin": "漫画",
                   "ip_name": "楚乌（墨飞，金龙奖最佳剧情漫画金奖）",
                   "synopsis": "外卖小哥张炸误入凶宅惨死后异变重生，成为游走阴阳的「殇人」，加入神秘组织「楚乌」渡化亡魂。",
-                  "release_window": "2026暑期",
+                  "release_window": "2026",
                   "date_confirmed": false,
                   "release_status": "预告",
-                  "notes": "中式恐怖+都市异能+国潮美学；原著漫画全网人气超15亿，PV首周短视频播放1.9亿。",
+                  "notes": "中式恐怖+都市异能+国潮美学；原著漫画全网人气超15亿，PV首周短视频播放1.9亿。2026暑期已过未播，第一季6集已过审待定档，退回年份2026，无确切日。",
                   "source_url": "https://mp.weixin.qq.com/s/ldlt_1y5wY1WkiLdB_dmAw"
                 },
                 {
@@ -729,10 +729,10 @@
                   "ip_origin": "小说",
                   "ip_name": "圣墟（辰东）",
                   "synopsis": "于破败尘世中逆势而上；辰东三部曲终章。",
-                  "release_window": "TBD",
+                  "release_window": "2028",
                   "date_confirmed": false,
                   "release_status": "预告",
-                  "notes": "以「极繁美学」重新定义视觉标准，收束辰东宇宙。",
+                  "notes": "以「极繁美学」重新定义视觉标准，收束辰东宇宙。剧场版《圣墟·路尽燎原》百度百科标播出时间2028年（暂定），无确切月日。",
                   "source_url": "https://www.toutiao.com/article/7654744462140228159/"
                 },
                 {
@@ -1203,10 +1203,10 @@
                   "ip_origin": "小说",
                   "ip_name": "圣墟（辰东）",
                   "synopsis": "破败尘世中石昊逆势而上，辰东三部曲终章的番剧化。",
-                  "release_window": "2026",
+                  "release_window": "2027",
                   "date_confirmed": false,
                   "release_status": "预告",
-                  "notes": "提出「极繁美学」单场景七层视觉层次；与《遮天》《完美世界》共构辰东宇宙。",
+                  "notes": "提出「极繁美学」单场景七层视觉层次；与《遮天》《完美世界》共构辰东宇宙。2026年内未开播，2027腾讯视频V视界大会/多家2027片单列为2027新作，更新至2027。",
                   "source_url": "https://finance.sina.cn/2026-06-22/detail-iniekknt9781181.d.html"
                 },
                 {
@@ -1870,11 +1870,11 @@
                   "ip_origin": "小说",
                   "ip_name": "万相之王（天蚕土豆）",
                   "synopsis": "李洛负天生空相、承五年死限，携姜青娥绝境逆袭成万相主宰。",
-                  "release_window": "2026",
-                  "date_confirmed": false,
-                  "release_status": "预告",
-                  "notes": "中影年年；青春热血正能量，色调明亮。2026-09-23头条文章「万相之王10月上线」，天蚕土豆直播亦称年底播出，取偏乐观值2026-10，无精确日。",
-                  "source_url": "https://pages.iqiyi.com/p/scpr/63x0awbw.html"
+                  "release_window": "2026-12-27",
+                  "date_confirmed": true,
+                  "release_status": "已定档",
+                  "notes": "中影年年；青春热血正能量，色调明亮。2026-12-15官宣定档12月27日起每周日9:00爱奇艺独播（腾讯新闻/爱奇艺动漫频道/新浪三源确认）。",
+                  "source_url": "https://news.qq.com/rain/a/20261215A0B1ZP00"
                 },
                 {
                   "title": "择日飞升",
@@ -2117,10 +2117,10 @@
                   "ip_origin": "小说",
                   "ip_name": "难哄（竹已，晋江/猫耳广播剧）",
                   "synopsis": "都市恋爱故事，「拥抱独属于你的太阳」。",
-                  "release_window": "2026H2",
+                  "release_window": "2027H2",
                   "date_confirmed": false,
                   "release_status": "预告",
-                  "notes": "导演董易；配音沿用猫耳FM同名广播剧原班人马（播放超1.4亿）。稀有2D都市恋爱。",
+                  "notes": "导演董易；配音沿用猫耳FM同名广播剧原班人马（播放超1.4亿）。稀有2D都市恋爱。2026-12最新PV口径「预计2027下半年上线」，无确切日。",
                   "source_url": "https://www.bilibili.com/read/cv43750963"
                 },
                 {
@@ -2189,10 +2189,10 @@
                   "ip_origin": "原创剧本",
                   "ip_name": "良药",
                   "synopsis": "百药皆禁的架空世界，游侠、失忆药师、捕卫与御药师因追寻怪物结盟揭开城市黑暗真相。",
-                  "release_window": "2026H2",
-                  "date_confirmed": false,
-                  "release_status": "预告",
-                  "notes": "导演杰特JATE；无畏之徒制作。武侠国风。",
+                  "release_window": "2027-01-14",
+                  "date_confirmed": true,
+                  "release_status": "已定档",
+                  "notes": "导演杰特JATE；无畏之徒制作。武侠国风。2026-12-19 B站国创官微发布定档PV，2027年1月14日起每周四12:00 bilibili独家。",
                   "source_url": "https://www.miyoushe.com/hna/article/70634158"
                 },
                 {
